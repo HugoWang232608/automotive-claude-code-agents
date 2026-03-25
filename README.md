@@ -1,3 +1,4 @@
+Note: This repository is an unmodified archive of the original [automotive-claude-code-agents], which has been deleted by the original author. It is preserved here under the MIT License for archival and continued use purposes.
 <p align="center">
   <img src="docs/assets/banner.png" alt="Automotive Claude Code Agents" width="800" />
 </p>
